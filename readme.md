@@ -1,8 +1,4 @@
-name: skills test
-description: |
-  for testing
----
-
+# skill test
 
 for testing purposes only, not a real skill.
 
